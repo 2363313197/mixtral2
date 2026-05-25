@@ -1,0 +1,20 @@
+{
+  "distance_1": {
+    "num_tokens": 11377,
+    "real_top1_covered_by_pred_top2_rate": 0.8248220093170432,
+    "real_top2_covered_by_pred_top2_rate": 0.6728487298936451,
+    "both_real_top1_top2_covered_rate": 0.5780961589171135,
+    "only_real_top1_covered_rate": 0.24672585039992967,
+    "only_real_top2_covered_rate": 0.0947525709765316,
+    "neither_covered_rate": 0.08042541970642525
+  },
+  "distance_2": {
+    "num_tokens": 11010,
+    "real_top1_covered_by_pred_top2_rate": 0.8331516802906449,
+    "real_top2_covered_by_pred_top2_rate": 0.6925522252497729,
+    "both_real_top1_top2_covered_rate": 0.5974568574023615,
+    "only_real_top1_covered_rate": 0.2356948228882834,
+    "only_real_top2_covered_rate": 0.09509536784741145,
+    "neither_covered_rate": 0.07175295186194369
+  }
+}

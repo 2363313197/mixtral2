@@ -1,0 +1,509 @@
+{
+  "summary": {
+    "num_decode_steps": 63,
+    "total_real_keys": 15253,
+    "step_to_step_reuse_rate": 0.9653182980397299,
+    "window_reuse_rate_w2": 0.982036320723792,
+    "window_reuse_rate_w4": 0.9835442208090212,
+    "window_reuse_rate_w8": 0.9837409034288337,
+    "avg_reuse_distance": 1.0209263578807064
+  },
+  "per_layer": [
+    {
+      "target_layer": 1,
+      "per_layer_reuse_rate": 0.9835728952772074,
+      "num_unique_experts_used": 8,
+      "expert_popularity_distribution": [
+        61,
+        58,
+        62,
+        61,
+        62,
+        62,
+        60,
+        61
+      ],
+      "total_accesses": 487
+    },
+    {
+      "target_layer": 2,
+      "per_layer_reuse_rate": 0.9839357429718876,
+      "num_unique_experts_used": 8,
+      "expert_popularity_distribution": [
+        62,
+        63,
+        62,
+        63,
+        63,
+        62,
+        62,
+        61
+      ],
+      "total_accesses": 498
+    },
+    {
+      "target_layer": 3,
+      "per_layer_reuse_rate": 0.9836734693877551,
+      "num_unique_experts_used": 8,
+      "expert_popularity_distribution": [
+        63,
+        61,
+        61,
+        61,
+        62,
+        61,
+        61,
+        60
+      ],
+      "total_accesses": 490
+    },
+    {
+      "target_layer": 4,
+      "per_layer_reuse_rate": 0.9838709677419355,
+      "num_unique_experts_used": 8,
+      "expert_popularity_distribution": [
+        62,
+        62,
+        63,
+        60,
+        63,
+        61,
+        63,
+        62
+      ],
+      "total_accesses": 496
+    },
+    {
+      "target_layer": 5,
+      "per_layer_reuse_rate": 0.9838709677419355,
+      "num_unique_experts_used": 8,
+      "expert_popularity_distribution": [
+        63,
+        63,
+        62,
+        61,
+        63,
+        63,
+        63,
+        58
+      ],
+      "total_accesses": 496
+    },
+    {
+      "target_layer": 6,
+      "per_layer_reuse_rate": 0.9837067209775967,
+      "num_unique_experts_used": 8,
+      "expert_popularity_distribution": [
+        61,
+        62,
+        63,
+        60,
+        63,
+        56,
+        63,
+        63
+      ],
+      "total_accesses": 491
+    },
+    {
+      "target_layer": 7,
+      "per_layer_reuse_rate": 0.9838383838383838,
+      "num_unique_experts_used": 8,
+      "expert_popularity_distribution": [
+        62,
+        63,
+        59,
+        62,
+        62,
+        63,
+        62,
+        62
+      ],
+      "total_accesses": 495
+    },
+    {
+      "target_layer": 8,
+      "per_layer_reuse_rate": 0.9837067209775967,
+      "num_unique_experts_used": 8,
+      "expert_popularity_distribution": [
+        62,
+        61,
+        62,
+        61,
+        63,
+        62,
+        63,
+        57
+      ],
+      "total_accesses": 491
+    },
+    {
+      "target_layer": 9,
+      "per_layer_reuse_rate": 0.9838709677419355,
+      "num_unique_experts_used": 8,
+      "expert_popularity_distribution": [
+        63,
+        62,
+        62,
+        61,
+        63,
+        63,
+        60,
+        62
+      ],
+      "total_accesses": 496
+    },
+    {
+      "target_layer": 10,
+      "per_layer_reuse_rate": 0.9839357429718876,
+      "num_unique_experts_used": 8,
+      "expert_popularity_distribution": [
+        62,
+        62,
+        63,
+        63,
+        63,
+        62,
+        60,
+        63
+      ],
+      "total_accesses": 498
+    },
+    {
+      "target_layer": 11,
+      "per_layer_reuse_rate": 0.9829787234042553,
+      "num_unique_experts_used": 8,
+      "expert_popularity_distribution": [
+        59,
+        63,
+        63,
+        37,
+        60,
+        62,
+        63,
+        63
+      ],
+      "total_accesses": 470
+    },
+    {
+      "target_layer": 12,
+      "per_layer_reuse_rate": 0.9837728194726166,
+      "num_unique_experts_used": 8,
+      "expert_popularity_distribution": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        59
+      ],
+      "total_accesses": 493
+    },
+    {
+      "target_layer": 13,
+      "per_layer_reuse_rate": 0.9838383838383838,
+      "num_unique_experts_used": 8,
+      "expert_popularity_distribution": [
+        61,
+        61,
+        63,
+        63,
+        60,
+        63,
+        63,
+        61
+      ],
+      "total_accesses": 495
+    },
+    {
+      "target_layer": 14,
+      "per_layer_reuse_rate": 0.9838709677419355,
+      "num_unique_experts_used": 8,
+      "expert_popularity_distribution": [
+        62,
+        62,
+        61,
+        62,
+        62,
+        61,
+        63,
+        63
+      ],
+      "total_accesses": 496
+    },
+    {
+      "target_layer": 15,
+      "per_layer_reuse_rate": 0.9835728952772074,
+      "num_unique_experts_used": 8,
+      "expert_popularity_distribution": [
+        61,
+        62,
+        62,
+        54,
+        63,
+        60,
+        62,
+        63
+      ],
+      "total_accesses": 487
+    },
+    {
+      "target_layer": 16,
+      "per_layer_reuse_rate": 0.9839034205231388,
+      "num_unique_experts_used": 8,
+      "expert_popularity_distribution": [
+        61,
+        63,
+        61,
+        63,
+        63,
+        62,
+        62,
+        62
+      ],
+      "total_accesses": 497
+    },
+    {
+      "target_layer": 17,
+      "per_layer_reuse_rate": 0.9836734693877551,
+      "num_unique_experts_used": 8,
+      "expert_popularity_distribution": [
+        62,
+        62,
+        63,
+        60,
+        62,
+        62,
+        61,
+        58
+      ],
+      "total_accesses": 490
+    },
+    {
+      "target_layer": 18,
+      "per_layer_reuse_rate": 0.9835728952772074,
+      "num_unique_experts_used": 8,
+      "expert_popularity_distribution": [
+        63,
+        56,
+        61,
+        63,
+        60,
+        60,
+        62,
+        62
+      ],
+      "total_accesses": 487
+    },
+    {
+      "target_layer": 19,
+      "per_layer_reuse_rate": 0.9836734693877551,
+      "num_unique_experts_used": 8,
+      "expert_popularity_distribution": [
+        62,
+        57,
+        62,
+        63,
+        63,
+        60,
+        62,
+        61
+      ],
+      "total_accesses": 490
+    },
+    {
+      "target_layer": 20,
+      "per_layer_reuse_rate": 0.9837067209775967,
+      "num_unique_experts_used": 8,
+      "expert_popularity_distribution": [
+        63,
+        62,
+        63,
+        56,
+        61,
+        62,
+        62,
+        62
+      ],
+      "total_accesses": 491
+    },
+    {
+      "target_layer": 21,
+      "per_layer_reuse_rate": 0.983640081799591,
+      "num_unique_experts_used": 8,
+      "expert_popularity_distribution": [
+        62,
+        62,
+        63,
+        58,
+        62,
+        60,
+        62,
+        60
+      ],
+      "total_accesses": 489
+    },
+    {
+      "target_layer": 22,
+      "per_layer_reuse_rate": 0.9838383838383838,
+      "num_unique_experts_used": 8,
+      "expert_popularity_distribution": [
+        63,
+        63,
+        61,
+        61,
+        61,
+        63,
+        62,
+        61
+      ],
+      "total_accesses": 495
+    },
+    {
+      "target_layer": 23,
+      "per_layer_reuse_rate": 0.9838383838383838,
+      "num_unique_experts_used": 8,
+      "expert_popularity_distribution": [
+        61,
+        63,
+        61,
+        59,
+        63,
+        63,
+        63,
+        62
+      ],
+      "total_accesses": 495
+    },
+    {
+      "target_layer": 24,
+      "per_layer_reuse_rate": 0.983739837398374,
+      "num_unique_experts_used": 8,
+      "expert_popularity_distribution": [
+        63,
+        63,
+        63,
+        61,
+        62,
+        58,
+        62,
+        60
+      ],
+      "total_accesses": 492
+    },
+    {
+      "target_layer": 25,
+      "per_layer_reuse_rate": 0.983640081799591,
+      "num_unique_experts_used": 8,
+      "expert_popularity_distribution": [
+        57,
+        61,
+        63,
+        61,
+        60,
+        62,
+        62,
+        63
+      ],
+      "total_accesses": 489
+    },
+    {
+      "target_layer": 26,
+      "per_layer_reuse_rate": 0.984,
+      "num_unique_experts_used": 8,
+      "expert_popularity_distribution": [
+        63,
+        63,
+        63,
+        62,
+        63,
+        62,
+        62,
+        62
+      ],
+      "total_accesses": 500
+    },
+    {
+      "target_layer": 27,
+      "per_layer_reuse_rate": 0.9839357429718876,
+      "num_unique_experts_used": 8,
+      "expert_popularity_distribution": [
+        62,
+        61,
+        62,
+        63,
+        63,
+        63,
+        62,
+        62
+      ],
+      "total_accesses": 498
+    },
+    {
+      "target_layer": 28,
+      "per_layer_reuse_rate": 0.9837728194726166,
+      "num_unique_experts_used": 8,
+      "expert_popularity_distribution": [
+        62,
+        61,
+        62,
+        60,
+        61,
+        63,
+        61,
+        63
+      ],
+      "total_accesses": 493
+    },
+    {
+      "target_layer": 29,
+      "per_layer_reuse_rate": 0.9837728194726166,
+      "num_unique_experts_used": 8,
+      "expert_popularity_distribution": [
+        62,
+        61,
+        61,
+        63,
+        62,
+        58,
+        63,
+        63
+      ],
+      "total_accesses": 493
+    },
+    {
+      "target_layer": 30,
+      "per_layer_reuse_rate": 0.9836065573770492,
+      "num_unique_experts_used": 8,
+      "expert_popularity_distribution": [
+        60,
+        62,
+        63,
+        63,
+        62,
+        55,
+        61,
+        62
+      ],
+      "total_accesses": 488
+    },
+    {
+      "target_layer": 31,
+      "per_layer_reuse_rate": 0.9835728952772074,
+      "num_unique_experts_used": 8,
+      "expert_popularity_distribution": [
+        62,
+        62,
+        56,
+        60,
+        63,
+        63,
+        63,
+        58
+      ],
+      "total_accesses": 487
+    }
+  ]
+}

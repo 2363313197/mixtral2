@@ -1,0 +1,48 @@
+{
+  "distance_1": {
+    "focus_layer_pair": {
+      "source_layer": 30,
+      "target_layer": 31
+    },
+    "focus": {
+      "num_tokens": 367,
+      "real_top2_avg_prob": 0.21589348864124971,
+      "real_top2_top3_gap": 0.13580639150732118,
+      "real_top2_covered_rate": 0.23433242506811988
+    },
+    "others": {
+      "num_tokens": 11010,
+      "real_top2_avg_prob": 0.17132401868410366,
+      "real_top2_top3_gap": 0.07195492082485706,
+      "real_top2_covered_rate": 0.6999091734786558
+    },
+    "delta_focus_minus_others": {
+      "real_top2_avg_prob": 0.04456946995714606,
+      "real_top2_top3_gap": 0.06385147068246412,
+      "real_top2_covered_rate": -0.46557674841053587
+    }
+  },
+  "distance_2": {
+    "focus_layer_pair": {
+      "source_layer": 30,
+      "target_layer": 31
+    },
+    "focus": {
+      "num_tokens": 0,
+      "real_top2_avg_prob": 0.0,
+      "real_top2_top3_gap": 0.0,
+      "real_top2_covered_rate": 0.0
+    },
+    "others": {
+      "num_tokens": 11010,
+      "real_top2_avg_prob": 0.17395083876003922,
+      "real_top2_top3_gap": 0.07479496109784954,
+      "real_top2_covered_rate": 0.7
+    },
+    "delta_focus_minus_others": {
+      "real_top2_avg_prob": -0.17395083876003922,
+      "real_top2_top3_gap": -0.07479496109784954,
+      "real_top2_covered_rate": -0.7
+    }
+  }
+}

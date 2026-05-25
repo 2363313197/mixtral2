@@ -1,0 +1,66 @@
+{
+  "distance_1": {
+    "0.0": {
+      "coverage_ratio": 1.0,
+      "selected_real_top1_covered_by_pred_top2_rate": 0.8248220093170432,
+      "selected_real_top2_covered_by_pred_top2_rate": 0.6728487298936451,
+      "selected_both_covered_rate": 0.5780961589171135,
+      "selected_only_real_top1_covered_rate": 0.24672585039992967,
+      "selected_only_real_top2_covered_rate": 0.0947525709765316,
+      "selected_neither_covered_rate": 0.08042541970642525,
+      "selected_num_tokens": 11377
+    },
+    "0.5": {
+      "coverage_ratio": 0.8076821657730509,
+      "selected_real_top1_covered_by_pred_top2_rate": 0.907171618239199,
+      "selected_real_top2_covered_by_pred_top2_rate": 0.7473065621939275,
+      "selected_both_covered_rate": 0.6846229187071499,
+      "selected_only_real_top1_covered_rate": 0.2225486995320492,
+      "selected_only_real_top2_covered_rate": 0.06268364348677767,
+      "selected_neither_covered_rate": 0.030144738274023287,
+      "selected_num_tokens": 9189
+    },
+    "0.7": {
+      "coverage_ratio": 0.6040256658169992,
+      "selected_real_top1_covered_by_pred_top2_rate": 0.9627473806752037,
+      "selected_real_top2_covered_by_pred_top2_rate": 0.8332363213038417,
+      "selected_both_covered_rate": 0.8048603026775321,
+      "selected_only_real_top1_covered_rate": 0.1578870779976717,
+      "selected_only_real_top2_covered_rate": 0.028376018626309663,
+      "selected_neither_covered_rate": 0.008876600698486612,
+      "selected_num_tokens": 6872
+    }
+  },
+  "distance_2": {
+    "0.0": {
+      "coverage_ratio": 1.0,
+      "selected_real_top1_covered_by_pred_top2_rate": 0.8331516802906449,
+      "selected_real_top2_covered_by_pred_top2_rate": 0.6925522252497729,
+      "selected_both_covered_rate": 0.5974568574023615,
+      "selected_only_real_top1_covered_rate": 0.2356948228882834,
+      "selected_only_real_top2_covered_rate": 0.09509536784741145,
+      "selected_neither_covered_rate": 0.07175295186194369,
+      "selected_num_tokens": 11010
+    },
+    "0.5": {
+      "coverage_ratio": 0.8397820163487738,
+      "selected_real_top1_covered_by_pred_top2_rate": 0.9007138221933809,
+      "selected_real_top2_covered_by_pred_top2_rate": 0.7508111615833875,
+      "selected_both_covered_rate": 0.6836469824789098,
+      "selected_only_real_top1_covered_rate": 0.21706683971447113,
+      "selected_only_real_top2_covered_rate": 0.06716417910447761,
+      "selected_neither_covered_rate": 0.03212199870214147,
+      "selected_num_tokens": 9246
+    },
+    "0.7": {
+      "coverage_ratio": 0.6323342415985468,
+      "selected_real_top1_covered_by_pred_top2_rate": 0.9616489514507326,
+      "selected_real_top2_covered_by_pred_top2_rate": 0.8313702958919851,
+      "selected_both_covered_rate": 0.8020683711577133,
+      "selected_only_real_top1_covered_rate": 0.15958058029301925,
+      "selected_only_real_top2_covered_rate": 0.02930192473427176,
+      "selected_neither_covered_rate": 0.009049123814995692,
+      "selected_num_tokens": 6962
+    }
+  }
+}

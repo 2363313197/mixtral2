@@ -1,0 +1,244 @@
+{
+  "rows": [
+    {
+      "model": "Group A BCE only",
+      "distance": 1,
+      "top1_exact_acc": 0.5718554979344291,
+      "top2_set_acc": 0.5917201371187484,
+      "top2_hit_rate": 0.7609651050364771,
+      "any_hit_rate": 0.9302100729542059,
+      "num_tokens": 11377,
+      "confidence_0.5_coverage": 0.9776742550760306,
+      "confidence_0.5_selected_top2_hit_rate": 0.7710599658365549,
+      "confidence_0.5_selected_any_hit_rate": 0.9382360873864964,
+      "confidence_0.7_coverage": 0.9193987870264568,
+      "confidence_0.7_selected_top2_hit_rate": 0.7954588910133843,
+      "confidence_0.7_selected_any_hit_rate": 0.9561185468451243
+    },
+    {
+      "model": "Group A BCE only",
+      "distance": 2,
+      "top1_exact_acc": 0.5915531335149864,
+      "top2_set_acc": 0.6060853769300636,
+      "top2_hit_rate": 0.7736603088101726,
+      "any_hit_rate": 0.9412352406902815,
+      "num_tokens": 11010,
+      "confidence_0.5_coverage": 0.9904632152588556,
+      "confidence_0.5_selected_top2_hit_rate": 0.7776249426868409,
+      "confidence_0.5_selected_any_hit_rate": 0.943878954607978,
+      "confidence_0.7_coverage": 0.94141689373297,
+      "confidence_0.7_selected_top2_hit_rate": 0.7958031837916064,
+      "confidence_0.7_selected_any_hit_rate": 0.955812831644959
+    },
+    {
+      "model": "Group B BCE+top1CE",
+      "distance": 1,
+      "top1_exact_acc": 0.4876505229849697,
+      "top2_set_acc": 0.4985497055462776,
+      "top2_hit_rate": 0.6914388678913598,
+      "any_hit_rate": 0.8843280302364419,
+      "num_tokens": 11377,
+      "confidence_0.5_coverage": 0.25859189593038584,
+      "confidence_0.5_selected_top2_hit_rate": 0.9405166553365057,
+      "confidence_0.5_selected_any_hit_rate": 0.9932019034670292,
+      "confidence_0.7_coverage": 0.0009668629691482817,
+      "confidence_0.7_selected_top2_hit_rate": 0.9090909090909091,
+      "confidence_0.7_selected_any_hit_rate": 1.0
+    },
+    {
+      "model": "Group B BCE+top1CE",
+      "distance": 2,
+      "top1_exact_acc": 0.4948228882833787,
+      "top2_set_acc": 0.5075386012715712,
+      "top2_hit_rate": 0.7021798365122616,
+      "any_hit_rate": 0.8968210717529519,
+      "num_tokens": 11010,
+      "confidence_0.5_coverage": 0.2508628519527702,
+      "confidence_0.5_selected_top2_hit_rate": 0.9476828385228095,
+      "confidence_0.5_selected_any_hit_rate": 0.9923968139029689,
+      "confidence_0.7_coverage": 0.0023614895549500456,
+      "confidence_0.7_selected_top2_hit_rate": 0.9615384615384616,
+      "confidence_0.7_selected_any_hit_rate": 1.0
+    },
+    {
+      "model": "Group C BCE+top1CE+top2CE",
+      "distance": 1,
+      "top1_exact_acc": 0.4674342972664147,
+      "top2_set_acc": 0.44572382877735783,
+      "top2_hit_rate": 0.6565439043684627,
+      "any_hit_rate": 0.8673639799595676,
+      "num_tokens": 11377,
+      "confidence_0.5_coverage": 0.01142656236266151,
+      "confidence_0.5_selected_top2_hit_rate": 0.9692307692307692,
+      "confidence_0.5_selected_any_hit_rate": 1.0,
+      "confidence_0.7_coverage": 0.0,
+      "confidence_0.7_selected_top2_hit_rate": 0.0,
+      "confidence_0.7_selected_any_hit_rate": 0.0
+    },
+    {
+      "model": "Group C BCE+top1CE+top2CE",
+      "distance": 2,
+      "top1_exact_acc": 0.5082652134423251,
+      "top2_set_acc": 0.4554950045413261,
+      "top2_hit_rate": 0.6696639418710263,
+      "any_hit_rate": 0.8838328792007266,
+      "num_tokens": 11010,
+      "confidence_0.5_coverage": 0.016712079927338783,
+      "confidence_0.5_selected_top2_hit_rate": 0.9483695652173914,
+      "confidence_0.5_selected_any_hit_rate": 0.9891304347826086,
+      "confidence_0.7_coverage": 0.0,
+      "confidence_0.7_selected_top2_hit_rate": 0.0,
+      "confidence_0.7_selected_any_hit_rate": 0.0
+    },
+    {
+      "model": "Group D BCE+top1CE+top2CE+KL",
+      "distance": 1,
+      "top1_exact_acc": 0.616419091148809,
+      "top2_set_acc": 0.5172716884943307,
+      "top2_hit_rate": 0.7077436934165422,
+      "any_hit_rate": 0.8982156983387536,
+      "num_tokens": 11377,
+      "confidence_0.5_coverage": 0.17104684890568692,
+      "confidence_0.5_selected_top2_hit_rate": 0.8833504624871531,
+      "confidence_0.5_selected_any_hit_rate": 0.9907502569373073,
+      "confidence_0.7_coverage": 0.003691658609475257,
+      "confidence_0.7_selected_top2_hit_rate": 0.8928571428571429,
+      "confidence_0.7_selected_any_hit_rate": 1.0
+    },
+    {
+      "model": "Group D BCE+top1CE+top2CE+KL",
+      "distance": 2,
+      "top1_exact_acc": 0.6353315168029064,
+      "top2_set_acc": 0.5376930063578564,
+      "top2_hit_rate": 0.726975476839237,
+      "any_hit_rate": 0.9162579473206176,
+      "num_tokens": 11010,
+      "confidence_0.5_coverage": 0.17611262488646684,
+      "confidence_0.5_selected_top2_hit_rate": 0.88602372356885,
+      "confidence_0.5_selected_any_hit_rate": 0.9886539453326457,
+      "confidence_0.7_coverage": 0.004722979109900091,
+      "confidence_0.7_selected_top2_hit_rate": 0.9230769230769231,
+      "confidence_0.7_selected_any_hit_rate": 1.0
+    },
+    {
+      "model": "Group E BCE+top1CE+top2CE+KL+ranking",
+      "distance": 1,
+      "top1_exact_acc": 0.604201459084117,
+      "top2_set_acc": 0.515425859189593,
+      "top2_hit_rate": 0.7063373472795992,
+      "any_hit_rate": 0.8972488353696053,
+      "num_tokens": 11377,
+      "confidence_0.5_coverage": 0.1464357915091852,
+      "confidence_0.5_selected_top2_hit_rate": 0.8721488595438175,
+      "confidence_0.5_selected_any_hit_rate": 0.9915966386554622,
+      "confidence_0.7_coverage": 0.0029884855410037795,
+      "confidence_0.7_selected_top2_hit_rate": 0.8823529411764706,
+      "confidence_0.7_selected_any_hit_rate": 1.0
+    },
+    {
+      "model": "Group E BCE+top1CE+top2CE+KL+ranking",
+      "distance": 2,
+      "top1_exact_acc": 0.6326067211625794,
+      "top2_set_acc": 0.5304268846503178,
+      "top2_hit_rate": 0.7202543142597638,
+      "any_hit_rate": 0.9100817438692098,
+      "num_tokens": 11010,
+      "confidence_0.5_coverage": 0.17247956403269754,
+      "confidence_0.5_selected_top2_hit_rate": 0.866245392311743,
+      "confidence_0.5_selected_any_hit_rate": 0.9863085834649815,
+      "confidence_0.7_coverage": 0.0036330608537693005,
+      "confidence_0.7_selected_top2_hit_rate": 0.9,
+      "confidence_0.7_selected_any_hit_rate": 1.0
+    }
+  ],
+  "improvement_vs_group_a": {
+    "Group B BCE+top1CE": {
+      "distance_1": {
+        "top1_exact_acc_improvement_abs": -0.08420497494945944,
+        "top1_exact_acc_improvement_pct": -14.72486935136797,
+        "top2_hit_rate_improvement_abs": -0.0695262371451173,
+        "top2_hit_rate_improvement_pct": -9.136586774472995,
+        "any_hit_rate_improvement_abs": -0.04588204271776397,
+        "any_hit_rate_improvement_pct": -4.9324388169706195,
+        "confidence_0.5_selected_top2_hit_rate_improvement_abs": 0.16945668949995085,
+        "confidence_0.5_selected_top2_hit_rate_improvement_pct": 21.977109045740725
+      },
+      "distance_2": {
+        "top1_exact_acc_improvement_abs": -0.09673024523160767,
+        "top1_exact_acc_improvement_pct": -16.351911561492404,
+        "top2_hit_rate_improvement_abs": -0.07148047229791099,
+        "top2_hit_rate_improvement_pct": -9.23925804179385,
+        "any_hit_rate_improvement_abs": -0.044414168937329634,
+        "any_hit_rate_improvement_pct": -4.718710798031451,
+        "confidence_0.5_selected_top2_hit_rate_improvement_abs": 0.17005789583596864,
+        "confidence_0.5_selected_top2_hit_rate_improvement_pct": 21.86888389258535
+      }
+    },
+    "Group C BCE+top1CE+top2CE": {
+      "distance_1": {
+        "top1_exact_acc_improvement_abs": -0.10442120066801441,
+        "top1_exact_acc_improvement_pct": -18.26006762988011,
+        "top2_hit_rate_improvement_abs": -0.10442120066801441,
+        "top2_hit_rate_improvement_pct": -13.722206179613053,
+        "any_hit_rate_improvement_abs": -0.06284609299463828,
+        "any_hit_rate_improvement_pct": -6.756118302938672,
+        "confidence_0.5_selected_top2_hit_rate_improvement_abs": 0.19817080339421433,
+        "confidence_0.5_selected_top2_hit_rate_improvement_pct": 25.701088394494793
+      },
+      "distance_2": {
+        "top1_exact_acc_improvement_abs": -0.08328792007266128,
+        "top1_exact_acc_improvement_pct": -14.0795332412099,
+        "top2_hit_rate_improvement_abs": -0.10399636693914627,
+        "top2_hit_rate_improvement_pct": -13.442122563982162,
+        "any_hit_rate_improvement_abs": -0.05740236148955491,
+        "any_hit_rate_improvement_pct": -6.09862009070732,
+        "confidence_0.5_selected_top2_hit_rate_improvement_abs": 0.17074462253055045,
+        "confidence_0.5_selected_top2_hit_rate_improvement_pct": 21.957194678014773
+      }
+    },
+    "Group D BCE+top1CE+top2CE+KL": {
+      "distance_1": {
+        "top1_exact_acc_improvement_abs": 0.04456359321437986,
+        "top1_exact_acc_improvement_pct": 7.792806640024587,
+        "top2_hit_rate_improvement_abs": -0.05322141161993488,
+        "top2_hit_rate_improvement_pct": -6.993935893733746,
+        "any_hit_rate_improvement_abs": -0.03199437461545229,
+        "any_hit_rate_improvement_pct": -3.439478408768787,
+        "confidence_0.5_selected_top2_hit_rate_improvement_abs": 0.1122904966505982,
+        "confidence_0.5_selected_top2_hit_rate_improvement_pct": 14.563134078523918
+      },
+      "distance_2": {
+        "top1_exact_acc_improvement_abs": 0.04377838328792005,
+        "top1_exact_acc_improvement_pct": 7.4005834484876365,
+        "top2_hit_rate_improvement_abs": -0.046684831970935536,
+        "top2_hit_rate_improvement_pct": -6.034280347499417,
+        "any_hit_rate_improvement_abs": -0.024977293369663922,
+        "any_hit_rate_improvement_pct": -2.653671716684356,
+        "confidence_0.5_selected_top2_hit_rate_improvement_abs": 0.10839878088200905,
+        "confidence_0.5_selected_top2_hit_rate_improvement_pct": 13.93972530092345
+      }
+    },
+    "Group E BCE+top1CE+top2CE+KL+ranking": {
+      "distance_1": {
+        "top1_exact_acc_improvement_abs": 0.03234596114968791,
+        "top1_exact_acc_improvement_pct": 5.656317245619418,
+        "top2_hit_rate_improvement_abs": -0.05462775775687789,
+        "top2_hit_rate_improvement_pct": -7.178746751371641,
+        "any_hit_rate_improvement_abs": -0.03296123758460057,
+        "any_hit_rate_improvement_pct": -3.5434186903524583,
+        "confidence_0.5_selected_top2_hit_rate_improvement_abs": 0.1010888937072626,
+        "confidence_0.5_selected_top2_hit_rate_improvement_pct": 13.110380279903012
+      },
+      "distance_2": {
+        "top1_exact_acc_improvement_abs": 0.04105358764759304,
+        "top1_exact_acc_improvement_pct": 6.939966221403336,
+        "top2_hit_rate_improvement_abs": -0.05340599455040873,
+        "top2_hit_rate_improvement_pct": -6.903028880018786,
+        "any_hit_rate_improvement_abs": -0.031153496821071713,
+        "any_hit_rate_improvement_pct": -3.3098523593553946,
+        "confidence_0.5_selected_top2_hit_rate_improvement_abs": 0.08862044962490212,
+        "confidence_0.5_selected_top2_hit_rate_improvement_pct": 11.396297207070255
+      }
+    }
+  }
+}

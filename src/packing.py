@@ -2,9 +2,18 @@ import torch
 from hqq.core.quantize import Quantizer
 from hqq.core.bitpack import BitPack
 
-class PackedTensor(torch.Tensor):
+class PackedTensor:
     def __init__(self, t: torch.Tensor):
-        self = t
+        self.tensor = t
+
+    def to(self, *args, **kwargs):
+        return PackedTensor(self.tensor.to(*args, **kwargs))
+
+    def __getattr__(self, name):
+        return getattr(self.tensor, name)
+
+    def __repr__(self):
+        return repr(self.tensor)
 
 # 4 bit to uint8
 def pack_4bit_u8_common(W_q: torch.Tensor):
@@ -14,9 +23,11 @@ def pack_4bit_u8_common(W_q: torch.Tensor):
     W_q = W_q.to(torch.uint8)
     p = (W_q[::2, ...] << 4) | (W_q[1::2, ...])
 
-    return PackedTensor(p.to(torch.uint8))
+    return p.to(torch.uint8)
 
 def unpack_4bit_u8_common(W_q: torch.Tensor):
+    if isinstance(W_q, PackedTensor):
+        W_q = W_q.tensor
     height = W_q.size(0)
     W_q = W_q.to(torch.uint8)
     result = torch.empty([2 * height] + list(W_q.shape[1:]),
@@ -38,9 +49,11 @@ def pack_2bit_u8_common(W_q: torch.Tensor):
     height = W_q.size(0)
     p = (W_q[::4, ...] << 6) | (W_q[1::4, ...] << 4) | (W_q[2::4, ...] << 2) | (W_q[3::4, ...])
 
-    return PackedTensor(p)
+    return p
 
 def unpack_2bit_u8_common(W_q: torch.Tensor):
+    if isinstance(W_q, PackedTensor):
+        W_q = W_q.tensor
     W_q = W_q.to(torch.uint8)
     height = W_q.size(0)
     result = torch.empty([4 * height] + list(W_q.shape[1:]),
@@ -78,13 +91,15 @@ def pack_3bit_i32_common(W_q: torch.Tensor):
     
     assert p.dtype == torch.int32
 
-    return PackedTensor(p)
+    return p
 
 def unpack_3bit_i32_common(W_q: torch.Tensor):
     """
     There may be spare rows after unpacking (height is rounded to nearest multiple of 10)
     """
     
+    if isinstance(W_q, PackedTensor):
+        W_q = W_q.tensor
     assert W_q.dtype == torch.int32
     height = W_q.size(0)
     

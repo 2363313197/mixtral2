@@ -1,0 +1,6 @@
+{
+  "available": false,
+  "reason": "details_jsonl has no future_router_probs fields; current dataset also lacks future_router_probs_next1/next2",
+  "required_next_step": "re-run evaluation and save per-token future_router_probs in prefill_predictor_details.jsonl",
+  "stats": null
+}

@@ -1,0 +1,17 @@
+{
+  "high_coverage_ratio": 0.9875585480093677,
+  "high_top2_hit_rate": 0.6950496516970506,
+  "high_any_hit_rate": 0.924559063287387,
+  "mid_coverage_ratio": 0.010733801717408275,
+  "mid_top2_hit_rate": 0.3143939393939394,
+  "mid_any_hit_rate": 0.553030303030303,
+  "low_coverage_ratio": 0.0017076502732240437,
+  "low_top2_hit_rate": 0.20476190476190476,
+  "low_any_hit_rate": 0.4,
+  "protected_set_avg_size_per_decode_step": 8.0,
+  "protected_set_hit_rate": 1.0,
+  "prefetch_candidate_avg_size_per_decode_step": 8.0,
+  "prefetch_candidate_hit_rate": 1.0,
+  "num_rows": 61488,
+  "num_decode_steps": 1008
+}

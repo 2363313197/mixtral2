@@ -1,0 +1,40 @@
+Explain the core idea of machine learning model debugging in plain language.
+Write a short checklist for machine learning model debugging.
+Give three common mistakes in machine learning model debugging and how to avoid them.
+Summarize machine learning model debugging for a beginner in one paragraph.
+Compare two approaches to machine learning model debugging with tradeoffs.
+Provide a practical step-by-step guide for machine learning model debugging.
+Explain the core idea of database indexing in plain language.
+Write a short checklist for database indexing.
+Give three common mistakes in database indexing and how to avoid them.
+Summarize database indexing for a beginner in one paragraph.
+Compare two approaches to database indexing with tradeoffs.
+Provide a practical step-by-step guide for database indexing.
+Explain the core idea of REST API design in plain language.
+Write a short checklist for REST API design.
+Give three common mistakes in REST API design and how to avoid them.
+Summarize REST API design for a beginner in one paragraph.
+Compare two approaches to REST API design with tradeoffs.
+Provide a practical step-by-step guide for REST API design.
+Explain the core idea of distributed tracing in plain language.
+Write a short checklist for distributed tracing.
+Give three common mistakes in distributed tracing and how to avoid them.
+Summarize distributed tracing for a beginner in one paragraph.
+Compare two approaches to distributed tracing with tradeoffs.
+Provide a practical step-by-step guide for distributed tracing.
+Explain the core idea of GPU memory optimization in PyTorch in plain language.
+Write a short checklist for GPU memory optimization in PyTorch.
+Give three common mistakes in GPU memory optimization in PyTorch and how to avoid them.
+Summarize GPU memory optimization in PyTorch for a beginner in one paragraph.
+Compare two approaches to GPU memory optimization in PyTorch with tradeoffs.
+Provide a practical step-by-step guide for GPU memory optimization in PyTorch.
+Explain the core idea of secure secret management in plain language.
+Write a short checklist for secure secret management.
+Give three common mistakes in secure secret management and how to avoid them.
+Summarize secure secret management for a beginner in one paragraph.
+Compare two approaches to secure secret management with tradeoffs.
+Provide a practical step-by-step guide for secure secret management.
+Explain the core idea of Docker image optimization in plain language.
+Write a short checklist for Docker image optimization.
+Give three common mistakes in Docker image optimization and how to avoid them.
+Summarize Docker image optimization for a beginner in one paragraph.

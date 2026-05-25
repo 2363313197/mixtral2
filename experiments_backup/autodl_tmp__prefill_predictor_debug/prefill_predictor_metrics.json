@@ -1,0 +1,16 @@
+{
+  "distance_1": {
+    "top1_exact_acc": 0.10669975186104218,
+    "top2_set_acc": 0.03225806451612903,
+    "top2_hit_rate": 0.2369727047146402,
+    "any_hit_rate": 0.44168734491315137,
+    "num_tokens": 403
+  },
+  "distance_2": {
+    "top1_exact_acc": 0.08974358974358974,
+    "top2_set_acc": 0.03333333333333333,
+    "top2_hit_rate": 0.23461538461538461,
+    "any_hit_rate": 0.4358974358974359,
+    "num_tokens": 390
+  }
+}

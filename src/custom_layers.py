@@ -11,6 +11,64 @@ from torch.nn import functional as F
 
 from .packing import pack_4bit_u8_common, pack_2bit_u8_common, unpack_4bit_u8_common, unpack_2bit_u8_common
 from .triton_kernels import triton_matmul4_transpose, triton_matmul3_transpose, triton_matmul2_transpose
+from .routing_logger import get_routing_logger
+
+
+_hqq_load_state_dict = HQQLinear.load_state_dict
+
+
+def _load_state_dict_with_default_packing(self, state_dict, strict=True, assign=False):
+    # Some serialized HQQ checkpoints omit "packing" in meta. Infer it from nbits.
+    original_state = dict(state_dict)
+    try:
+        return _hqq_load_state_dict(self, state_dict, strict=strict, assign=assign)
+    except KeyError as error:
+        if str(error) != "'packing'":
+            raise
+
+        patched_state = dict(original_state)
+        if "packing" not in patched_state:
+            nbits = None
+            if "nbits" in patched_state:
+                nbits = patched_state["nbits"]
+            elif isinstance(patched_state.get("meta"), dict) and "nbits" in patched_state["meta"]:
+                nbits = patched_state["meta"]["nbits"]
+            elif getattr(self, "quant_config", None) is not None:
+                nbits = self.quant_config["weight_quant_params"]["nbits"]
+
+            if isinstance(nbits, torch.Tensor):
+                nbits = int(nbits.item())
+            elif nbits is not None:
+                nbits = int(nbits)
+
+            if nbits is None:
+                raise
+
+            patched_state["packing"] = Quantizer.bit_to_packing[nbits]
+
+        return _hqq_load_state_dict(self, patched_state, strict=strict, assign=assign)
+
+
+HQQLinear.load_state_dict = _load_state_dict_with_default_packing
+
+
+def _get_unpack_view_dtype_for_packing(packing: str):
+    """Compatibility helper across HQQ versions.
+
+    Some HQQ versions expose Quantizer.unpack_view_dtype, others do not.
+    For older builds, infer the dtype from packing name.
+    """
+    mapping = getattr(Quantizer, "unpack_view_dtype", None)
+    if isinstance(mapping, dict) and packing in mapping:
+        return mapping[packing]
+
+    fallback = {
+        "8bit_u8": torch.uint8,
+        "4bit_u8": torch.uint8,
+        "2bit_u8": torch.uint8,
+        "3bit_32": torch.int32,
+    }
+    return fallback.get(packing, torch.uint8)
 
 
 class HQQLinearTritonSavable(HQQLinear):
@@ -130,6 +188,12 @@ class HQQLinearTritonSavable(HQQLinear):
                     _remove_tensors_recursive(d[k])
 
         _remove_tensors_recursive(meta)
+        if 'packing' not in meta:
+            meta['packing'] = Quantizer.bit_to_packing[quant_config['weight_quant_params']['nbits']]
+        if 'unpack_view_dtype' not in meta:
+            meta['unpack_view_dtype'] = _get_unpack_view_dtype_for_packing(meta['packing'])
+        if 'view_as_float' not in meta:
+            meta['view_as_float'] = False
 
         return meta
         
@@ -190,16 +254,23 @@ class HQQLinearTritonSavable(HQQLinear):
             
         if not hasattr(self, 'meta'):
             self.meta = {}
+
+        if 'packing' not in self.meta:
+            self.meta['packing'] = Quantizer.bit_to_packing[self.quant_config['weight_quant_params']['nbits']]
+        if 'unpack_view_dtype' not in self.meta:
+            self.meta['unpack_view_dtype'] = _get_unpack_view_dtype_for_packing(self.meta['packing'])
+        if 'view_as_float' not in self.meta:
+            self.meta['view_as_float'] = False
         
         if (prefix + 'meta.meta_scale.scale') in state_dict:
             self.meta['scale_q'] = _get('meta.scale_q')
             self.meta['quant_scale'] = True
             if not 'meta_scale' in self.meta:
                 self.meta['meta_scale'] = {}
-            self.meta['meta_scale'] |= {
+            self.meta['meta_scale'].update({
                 'scale': _get('meta.meta_scale.scale'),
                 'zero': _get('meta.meta_scale.zero')
-            }
+            })
         else:
             self.meta['scale'] = _get('meta.scale')
         if (prefix + 'meta.meta_zero.scale') in state_dict:
@@ -207,10 +278,10 @@ class HQQLinearTritonSavable(HQQLinear):
             self.meta['quant_zero'] = True
             if not 'meta_zero' in self.meta:
                 self.meta['meta_zero'] = {}
-            self.meta['meta_zero'] |= {
+            self.meta['meta_zero'].update({
                 'scale': _get('meta.meta_zero.scale'),
                 'zero': _get('meta.meta_zero.zero')
-            }
+            })
         else:
             self.meta['zero'] = _get('meta.zero')
         self.ready = True
@@ -233,13 +304,6 @@ class HQQLinearTritonSavable(HQQLinear):
         
         return paths
     
-    def state_dict(self, *args, **kwargs):
-        return nn.Module.state_dict(self, *args, **kwargs)
-    
-    def load_state_dict(self, *args, **kwargs):
-        nn.Module.load_state_dict(self, *args, **kwargs)
-
-
 class MixtralBLockSparseTop2MLP_HQQ(nn.Module):
     def __init__(self, config: MixtralConfig, quant_config: Dict[str, Any], meta1, meta2):
         super().__init__()
@@ -257,7 +321,7 @@ class MixtralBLockSparseTop2MLP_HQQ(nn.Module):
 
 
 class SparseMoeWrapper(nn.Module):
-    def __init__(self, config, layer_id, gate, expert_cache):
+    def __init__(self, config, layer_id, gate, expert_cache, expert_predictor=None, prefill_prediction_logger=None, prefill_dataset_collector=None, decode_expert_predictor=None, decode_prediction_logger=None, decode_dataset_collector=None):
         super().__init__()
 
         self.hidden_dim = config.hidden_size
@@ -265,18 +329,101 @@ class SparseMoeWrapper(nn.Module):
         self.num_experts = config.num_local_experts
         self.top_k = config.num_experts_per_tok
         self.layer_id = layer_id
+        self.num_layers = config.num_hidden_layers
 
         self.gate = gate
         self.experts = expert_cache
+        self.expert_predictor = expert_predictor
+        self.prefill_prediction_logger = prefill_prediction_logger
+        self.prefill_dataset_collector = prefill_dataset_collector
+        self.decode_expert_predictor = decode_expert_predictor
+        self.decode_prediction_logger = decode_prediction_logger
+        self.decode_dataset_collector = decode_dataset_collector
 
     def forward(self, hidden_states: torch.Tensor) -> torch.Tensor:
         batch_size, sequence_length, hidden_dim = hidden_states.shape
+        is_prefill = sequence_length > 1
+
+        hidden_states_3d = hidden_states
         hidden_states = hidden_states.view(-1, hidden_dim)
         # router_logits: (batch * sequence_length, n_experts)
         router_logits = self.gate(hidden_states)
 
-        routing_weights = F.softmax(router_logits, dim=1, dtype=torch.float)
-        routing_weights, selected_experts = torch.topk(routing_weights, self.top_k, dim=-1)
+        router_probs = F.softmax(router_logits, dim=1, dtype=torch.float)
+
+        # Prefill usually processes multiple tokens together (seq_len > 1),
+        # while decode is typically token-by-token (seq_len == 1).
+        # Predictor/collector are side-channel only and do not change routing.
+        if is_prefill and self.expert_predictor is not None and self.prefill_prediction_logger is not None:
+            self.prefill_prediction_logger.record_predictions(
+                source_layer_idx=self.layer_id,
+                hidden_states=hidden_states_3d,
+                current_router_probs=router_probs,
+                predictor=self.expert_predictor,
+            )
+        if is_prefill and self.prefill_dataset_collector is not None:
+            self.prefill_dataset_collector.record_source_hidden(
+                source_layer_idx=self.layer_id,
+                hidden_states=hidden_states_3d,
+                current_router_probs=router_probs,
+            )
+
+        if (not is_prefill) and self.layer_id == 0:
+            if self.decode_prediction_logger is not None:
+                self.decode_prediction_logger.on_new_decode_step()
+            if self.decode_dataset_collector is not None:
+                self.decode_dataset_collector.on_new_decode_step()
+
+        if (not is_prefill) and self.decode_expert_predictor is not None and self.decode_prediction_logger is not None:
+            self.decode_prediction_logger.record_predictions(
+                source_layer_idx=self.layer_id,
+                hidden_states=hidden_states_3d,
+                current_router_probs=router_probs,
+                predictor=self.decode_expert_predictor,
+            )
+        if (not is_prefill) and self.decode_dataset_collector is not None:
+            self.decode_dataset_collector.record_source_hidden(
+                source_layer_idx=self.layer_id,
+                hidden_states=hidden_states_3d,
+                current_router_probs=router_probs,
+            )
+
+        routing_weights = router_probs
+        top_k_scores, selected_experts = torch.topk(routing_weights, self.top_k, dim=-1)
+
+        if is_prefill and self.prefill_prediction_logger is not None:
+            self.prefill_prediction_logger.consume_real_top2(
+                target_layer_idx=self.layer_id,
+                real_top2=selected_experts,
+                target_router_probs=router_probs,
+            )
+        if is_prefill and self.prefill_dataset_collector is not None:
+            self.prefill_dataset_collector.consume_real_top2(
+                target_layer_idx=self.layer_id,
+                real_top2=selected_experts,
+                target_router_probs=router_probs,
+            )
+
+        if (not is_prefill) and self.decode_prediction_logger is not None:
+            self.decode_prediction_logger.consume_real_top2(
+                target_layer_idx=self.layer_id,
+                real_top2=selected_experts,
+                target_router_probs=router_probs,
+            )
+        if (not is_prefill) and self.decode_dataset_collector is not None:
+            self.decode_dataset_collector.consume_real_top2(
+                target_layer_idx=self.layer_id,
+                real_top2=selected_experts,
+                target_router_probs=router_probs,
+            )
+
+        get_routing_logger().log_topk(
+            layer_id=self.layer_id,
+            sequence_length=sequence_length,
+            selected_experts=selected_experts,
+            top_k_scores=top_k_scores,
+        )
+        routing_weights = top_k_scores
         routing_weights /= routing_weights.sum(dim=-1, keepdim=True)
         # we cast back to the input dtype
         routing_weights = routing_weights.to(hidden_states.dtype)

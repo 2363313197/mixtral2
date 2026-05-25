@@ -1,0 +1,165 @@
+{
+  "focus_layer_pair": {
+    "source_layer": 30,
+    "target_layer": 31,
+    "distance": 1
+  },
+  "focus_metrics": {
+    "num_tokens": 367,
+    "top1_exact_acc": 0.15803814713896458,
+    "top2_set_acc": 0.04087193460490463,
+    "top2_hit_rate": 0.2847411444141689,
+    "any_hit_rate": 0.5286103542234333,
+    "real_top1_covered_by_pred_top2_rate": 0.335149863760218,
+    "real_top2_covered_by_pred_top2_rate": 0.23433242506811988,
+    "avg_confidence_sum_top2": 0.5959531257198032,
+    "avg_confidence_margin_2_3": 0.05909804509038233
+  },
+  "other_source_layers_avg_metrics": {
+    "num_tokens": 11010,
+    "top1_exact_acc": 0.5856494096276113,
+    "top2_set_acc": 0.6100817438692098,
+    "top2_hit_rate": 0.7768392370572207,
+    "any_hit_rate": 0.9435967302452316,
+    "real_top1_covered_by_pred_top2_rate": 0.8537693006357856,
+    "real_top2_covered_by_pred_top2_rate": 0.6999091734786558,
+    "avg_confidence_sum_top2": 0.94820415844547,
+    "avg_confidence_margin_2_3": 0.08393107722583341
+  },
+  "delta_focus_minus_others": {
+    "top1_exact_acc": -0.42761126248864667,
+    "top2_set_acc": -0.5692098092643051,
+    "top2_hit_rate": -0.49209809264305177,
+    "any_hit_rate": -0.41498637602179833,
+    "real_top1_covered_by_pred_top2_rate": -0.5186194368755677,
+    "real_top2_covered_by_pred_top2_rate": -0.46557674841053587,
+    "avg_confidence_sum_top2": -0.3522510327256668,
+    "avg_confidence_margin_2_3": -0.024833032135451086
+  },
+  "pred_expert_distribution": [
+    {
+      "expert_id": 7,
+      "count": 169,
+      "rate": 0.23024523160762944
+    },
+    {
+      "expert_id": 2,
+      "count": 133,
+      "rate": 0.18119891008174388
+    },
+    {
+      "expert_id": 6,
+      "count": 99,
+      "rate": 0.13487738419618528
+    },
+    {
+      "expert_id": 1,
+      "count": 98,
+      "rate": 0.1335149863760218
+    },
+    {
+      "expert_id": 4,
+      "count": 87,
+      "rate": 0.11852861035422343
+    },
+    {
+      "expert_id": 5,
+      "count": 85,
+      "rate": 0.11580381471389646
+    },
+    {
+      "expert_id": 0,
+      "count": 51,
+      "rate": 0.06948228882833787
+    },
+    {
+      "expert_id": 3,
+      "count": 12,
+      "rate": 0.01634877384196185
+    }
+  ],
+  "real_top1_expert_distribution": [
+    {
+      "expert_id": 2,
+      "count": 109,
+      "rate": 0.2970027247956403
+    },
+    {
+      "expert_id": 1,
+      "count": 81,
+      "rate": 0.22070844686648503
+    },
+    {
+      "expert_id": 0,
+      "count": 42,
+      "rate": 0.11444141689373297
+    },
+    {
+      "expert_id": 5,
+      "count": 40,
+      "rate": 0.10899182561307902
+    },
+    {
+      "expert_id": 7,
+      "count": 32,
+      "rate": 0.08719346049046321
+    },
+    {
+      "expert_id": 6,
+      "count": 27,
+      "rate": 0.07356948228882834
+    },
+    {
+      "expert_id": 3,
+      "count": 18,
+      "rate": 0.04904632152588556
+    },
+    {
+      "expert_id": 4,
+      "count": 18,
+      "rate": 0.04904632152588556
+    }
+  ],
+  "real_top2_expert_distribution": [
+    {
+      "expert_id": 7,
+      "count": 107,
+      "rate": 0.29155313351498635
+    },
+    {
+      "expert_id": 5,
+      "count": 96,
+      "rate": 0.2615803814713896
+    },
+    {
+      "expert_id": 4,
+      "count": 49,
+      "rate": 0.1335149863760218
+    },
+    {
+      "expert_id": 2,
+      "count": 37,
+      "rate": 0.1008174386920981
+    },
+    {
+      "expert_id": 3,
+      "count": 31,
+      "rate": 0.08446866485013624
+    },
+    {
+      "expert_id": 1,
+      "count": 20,
+      "rate": 0.05449591280653951
+    },
+    {
+      "expert_id": 6,
+      "count": 15,
+      "rate": 0.04087193460490463
+    },
+    {
+      "expert_id": 0,
+      "count": 12,
+      "rate": 0.0326975476839237
+    }
+  ]
+}

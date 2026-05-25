@@ -1,0 +1,78 @@
+{
+  "distance_1": {
+    "top1_exact_acc": {
+      "baseline": 0.5957501280081925,
+      "history": 0.6024065540194572,
+      "abs_improvement": 0.0066564260112647045,
+      "pct_improvement": 1.1173184357541872
+    },
+    "top2_set_acc": {
+      "baseline": 0.4832309267793139,
+      "history": 0.49516769073220684,
+      "abs_improvement": 0.011936763952892948,
+      "pct_improvement": 2.470198675496681
+    },
+    "top2_hit_rate": {
+      "baseline": 0.7027649769585254,
+      "history": 0.7114695340501792,
+      "abs_improvement": 0.008704557091653853,
+      "pct_improvement": 1.2386156648451712
+    },
+    "any_hit_rate": {
+      "baseline": 0.9222990271377368,
+      "history": 0.9277713773681515,
+      "abs_improvement": 0.005472350230414702,
+      "pct_improvement": 0.5933379597501687
+    },
+    "conf_0.5_selected_top2_hit_rate": {
+      "baseline": 0.7085088458298231,
+      "history": 0.7159182749814115,
+      "abs_improvement": 0.007409429151588376,
+      "pct_improvement": 1.0457779313835198
+    },
+    "conf_0.7_selected_top2_hit_rate": {
+      "baseline": 0.7198751960489872,
+      "history": 0.7251929894311367,
+      "abs_improvement": 0.005317793382149549,
+      "pct_improvement": 0.7387104613877647
+    }
+  },
+  "distance_2": {
+    "top1_exact_acc": {
+      "baseline": 0.607175925925926,
+      "history": 0.609755291005291,
+      "abs_improvement": 0.00257936507936507,
+      "pct_improvement": 0.4248134633189898
+    },
+    "top2_set_acc": {
+      "baseline": 0.5003306878306878,
+      "history": 0.5146494708994709,
+      "abs_improvement": 0.014318783068783092,
+      "pct_improvement": 2.8618638466622652
+    },
+    "top2_hit_rate": {
+      "baseline": 0.7190310846560847,
+      "history": 0.7267691798941799,
+      "abs_improvement": 0.007738095238095211,
+      "pct_improvement": 1.0761836870788932
+    },
+    "any_hit_rate": {
+      "baseline": 0.9377314814814814,
+      "history": 0.9388888888888889,
+      "abs_improvement": 0.0011574074074074403,
+      "pct_improvement": 0.12342631449025283
+    },
+    "conf_0.5_selected_top2_hit_rate": {
+      "baseline": 0.7204559784953374,
+      "history": 0.7281097581207074,
+      "abs_improvement": 0.007653779625370061,
+      "pct_improvement": 1.0623521566654046
+    },
+    "conf_0.7_selected_top2_hit_rate": {
+      "baseline": 0.7259425524015256,
+      "history": 0.7330417227456258,
+      "abs_improvement": 0.007099170344100236,
+      "pct_improvement": 0.9779245369506344
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "distance_1": {
+    "num_tokens": 11377,
+    "real_top1_covered_by_pred_top2_rate": 0.837039641381735,
+    "real_top2_covered_by_pred_top2_rate": 0.6848905686912191,
+    "real_top2_missing_rate": 0.3151094313087809
+  },
+  "distance_2": {
+    "num_tokens": 11010,
+    "real_top1_covered_by_pred_top2_rate": 0.8473206176203452,
+    "real_top2_covered_by_pred_top2_rate": 0.7,
+    "real_top2_missing_rate": 0.3
+  }
+}

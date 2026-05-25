@@ -1,0 +1,35 @@
+{
+  "prefetch1": {
+    "prefetch_k": 1,
+    "prefetch_loads": 1953,
+    "demand_loads": 13301,
+    "useful_prefetches": 1952,
+    "useful_prefetches_distance1": 800,
+    "useful_prefetches_distance2": 1152,
+    "wasted_prefetches": 1,
+    "wasted_prefetches_evicted_before_use": 1,
+    "wasted_prefetches_tail_never_used": 0,
+    "prefetch_already_in_cache_count": 0,
+    "wasted_prefetch_ratio": 0.0005120327700972862,
+    "avg_prefetch_candidate_size": 1.0,
+    "avg_demand_loads_per_layer_step": 6.810547875064004
+  },
+  "prefetch2": {
+    "prefetch_k": 2,
+    "prefetch_loads": 3906,
+    "demand_loads": 11351,
+    "useful_prefetches": 3902,
+    "useful_prefetches_distance1": 1591,
+    "useful_prefetches_distance2": 2311,
+    "wasted_prefetches": 4,
+    "wasted_prefetches_evicted_before_use": 4,
+    "wasted_prefetches_tail_never_used": 0,
+    "prefetch_already_in_cache_count": 0,
+    "wasted_prefetch_ratio": 0.0010240655401945725,
+    "avg_prefetch_candidate_size": 2.0,
+    "avg_demand_loads_per_layer_step": 5.812083973374296
+  },
+  "prefetch_candidate_size_vs_demand_load_reduction": {
+    "demand_load_reduction_prefetch2_vs_prefetch1_ratio": 0.14660551838207653
+  }
+}

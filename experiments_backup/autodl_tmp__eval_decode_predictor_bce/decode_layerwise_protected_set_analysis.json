@@ -1,0 +1,48 @@
+{
+  "num_rows": 61488,
+  "num_layer_steps": 1953,
+  "overall_layerwise": {
+    "num_layer_steps": 1953,
+    "avg_protected_set_size_per_layer_step": 7.866871479774706,
+    "avg_prefetch_candidate_size_per_layer_step": 7.863287250384024,
+    "protected_set_hit_rate": 1.0,
+    "protected_set_top2_coverage": 0.988696267037281,
+    "prefetch_candidate_hit_rate": 1.0,
+    "prefetch_candidate_top2_coverage": 0.9883030990173849,
+    "empty_protected_set_ratio": 0.0,
+    "empty_prefetch_candidate_ratio": 0.0
+  },
+  "by_distance": {
+    "distance_1": {
+      "num_layer_steps": 1953,
+      "avg_protected_set_size_per_layer_step": 7.866871479774706,
+      "avg_prefetch_candidate_size_per_layer_step": 7.863287250384024,
+      "protected_set_hit_rate": 1.0,
+      "protected_set_top2_coverage": 0.988696267037281,
+      "prefetch_candidate_hit_rate": 1.0,
+      "prefetch_candidate_top2_coverage": 0.9883030990173849,
+      "empty_protected_set_ratio": 0.0,
+      "empty_prefetch_candidate_ratio": 0.0
+    },
+    "distance_2": {
+      "num_layer_steps": 1890,
+      "avg_protected_set_size_per_layer_step": 7.871957671957672,
+      "avg_prefetch_candidate_size_per_layer_step": 7.868783068783069,
+      "protected_set_hit_rate": 1.0,
+      "protected_set_top2_coverage": 0.989397203325775,
+      "prefetch_candidate_hit_rate": 1.0,
+      "prefetch_candidate_top2_coverage": 0.9890570672713531,
+      "empty_protected_set_ratio": 0.0,
+      "empty_prefetch_candidate_ratio": 0.0
+    }
+  },
+  "step_level_union_baseline": {
+    "num_steps": 63,
+    "avg_protected_set_size_per_step": 8.0,
+    "avg_prefetch_candidate_size_per_step": 8.0
+  },
+  "comparison": {
+    "step_union_avg_size_is_8_like_and_overwide": true,
+    "layerwise_avg_size_reduction": 0.1331285202252941
+  }
+}

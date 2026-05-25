@@ -1,0 +1,34 @@
+{
+  "all_layers": {
+    "distance_1": {
+      "num_tokens": 11377,
+      "top1_exact_acc": 0.5718554979344291,
+      "top2_set_acc": 0.5917201371187484,
+      "top2_hit_rate": 0.7609651050364771,
+      "any_hit_rate": 0.9302100729542059
+    },
+    "distance_2": {
+      "num_tokens": 11010,
+      "top1_exact_acc": 0.5915531335149864,
+      "top2_set_acc": 0.6060853769300636,
+      "top2_hit_rate": 0.7736603088101726,
+      "any_hit_rate": 0.9412352406902815
+    }
+  },
+  "exclude_source30_target31": {
+    "distance_1": {
+      "num_tokens": 11010,
+      "top1_exact_acc": 0.5856494096276113,
+      "top2_set_acc": 0.6100817438692098,
+      "top2_hit_rate": 0.7768392370572207,
+      "any_hit_rate": 0.9435967302452316
+    },
+    "distance_2": {
+      "num_tokens": 11010,
+      "top1_exact_acc": 0.5915531335149864,
+      "top2_set_acc": 0.6060853769300636,
+      "top2_hit_rate": 0.7736603088101726,
+      "any_hit_rate": 0.9412352406902815
+    }
+  }
+}

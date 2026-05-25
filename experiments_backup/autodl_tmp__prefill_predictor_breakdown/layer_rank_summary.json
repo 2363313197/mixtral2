@@ -1,0 +1,422 @@
+{
+  "distance_1": {
+    "source_layer_bottom5_by_top2_hit_rate": [
+      {
+        "layer": 30,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.1771117166212534,
+        "top2_set_acc": 0.04632152588555858,
+        "top2_hit_rate": 0.3133514986376022,
+        "any_hit_rate": 0.5803814713896458,
+        "avg_confidence_sum_top2": 0.362724495599965,
+        "avg_confidence_margin_2_3": 0.020998765483539177
+      },
+      {
+        "layer": 20,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.5395095367847411,
+        "top2_set_acc": 0.47411444141689374,
+        "top2_hit_rate": 0.6607629427792916,
+        "any_hit_rate": 0.8474114441416893,
+        "avg_confidence_sum_top2": 0.7028745830221462,
+        "avg_confidence_margin_2_3": 0.16750939022901923
+      },
+      {
+        "layer": 23,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.5367847411444142,
+        "top2_set_acc": 0.4822888283378747,
+        "top2_hit_rate": 0.6825613079019074,
+        "any_hit_rate": 0.8828337874659401,
+        "avg_confidence_sum_top2": 0.695210151435244,
+        "avg_confidence_margin_2_3": 0.1698927244105521
+      },
+      {
+        "layer": 25,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.5694822888283378,
+        "top2_set_acc": 0.49318801089918257,
+        "top2_hit_rate": 0.6825613079019074,
+        "any_hit_rate": 0.8719346049046321,
+        "avg_confidence_sum_top2": 0.7261103877254663,
+        "avg_confidence_margin_2_3": 0.1911364658672251
+      },
+      {
+        "layer": 21,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.4604904632152589,
+        "top2_set_acc": 0.4877384196185286,
+        "top2_hit_rate": 0.6920980926430518,
+        "any_hit_rate": 0.896457765667575,
+        "avg_confidence_sum_top2": 0.7090231762432597,
+        "avg_confidence_margin_2_3": 0.18338887123213396
+      }
+    ],
+    "source_layer_top5_by_top2_hit_rate": [
+      {
+        "layer": 12,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.6321525885558583,
+        "top2_set_acc": 0.7193460490463215,
+        "top2_hit_rate": 0.8474114441416893,
+        "any_hit_rate": 0.9754768392370572,
+        "avg_confidence_sum_top2": 0.7448168223170558,
+        "avg_confidence_margin_2_3": 0.2302360030180427
+      },
+      {
+        "layer": 15,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.6348773841961853,
+        "top2_set_acc": 0.7166212534059946,
+        "top2_hit_rate": 0.8460490463215259,
+        "any_hit_rate": 0.9754768392370572,
+        "avg_confidence_sum_top2": 0.7675263430182225,
+        "avg_confidence_margin_2_3": 0.2510570698399959
+      },
+      {
+        "layer": 13,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.6893732970027248,
+        "top2_set_acc": 0.6948228882833788,
+        "top2_hit_rate": 0.8351498637602179,
+        "any_hit_rate": 0.9754768392370572,
+        "avg_confidence_sum_top2": 0.7597130337268195,
+        "avg_confidence_margin_2_3": 0.23582272344251096
+      },
+      {
+        "layer": 14,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.6893732970027248,
+        "top2_set_acc": 0.6811989100817438,
+        "top2_hit_rate": 0.832425068119891,
+        "any_hit_rate": 0.9836512261580381,
+        "avg_confidence_sum_top2": 0.7606873328744228,
+        "avg_confidence_margin_2_3": 0.23097058387640712
+      },
+      {
+        "layer": 10,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.7084468664850136,
+        "top2_set_acc": 0.6839237057220708,
+        "top2_hit_rate": 0.8310626702997275,
+        "any_hit_rate": 0.9782016348773842,
+        "avg_confidence_sum_top2": 0.7609711945544146,
+        "avg_confidence_margin_2_3": 0.220317842454043
+      }
+    ],
+    "target_layer_bottom5_by_top2_hit_rate": [
+      {
+        "layer": 31,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.1771117166212534,
+        "top2_set_acc": 0.04632152588555858,
+        "top2_hit_rate": 0.3133514986376022,
+        "any_hit_rate": 0.5803814713896458,
+        "avg_confidence_sum_top2": 0.362724495599965,
+        "avg_confidence_margin_2_3": 0.020998765483539177
+      },
+      {
+        "layer": 21,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.5395095367847411,
+        "top2_set_acc": 0.47411444141689374,
+        "top2_hit_rate": 0.6607629427792916,
+        "any_hit_rate": 0.8474114441416893,
+        "avg_confidence_sum_top2": 0.7028745830221462,
+        "avg_confidence_margin_2_3": 0.16750939022901923
+      },
+      {
+        "layer": 24,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.5367847411444142,
+        "top2_set_acc": 0.4822888283378747,
+        "top2_hit_rate": 0.6825613079019074,
+        "any_hit_rate": 0.8828337874659401,
+        "avg_confidence_sum_top2": 0.695210151435244,
+        "avg_confidence_margin_2_3": 0.1698927244105521
+      },
+      {
+        "layer": 26,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.5694822888283378,
+        "top2_set_acc": 0.49318801089918257,
+        "top2_hit_rate": 0.6825613079019074,
+        "any_hit_rate": 0.8719346049046321,
+        "avg_confidence_sum_top2": 0.7261103877254663,
+        "avg_confidence_margin_2_3": 0.1911364658672251
+      },
+      {
+        "layer": 22,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.4604904632152589,
+        "top2_set_acc": 0.4877384196185286,
+        "top2_hit_rate": 0.6920980926430518,
+        "any_hit_rate": 0.896457765667575,
+        "avg_confidence_sum_top2": 0.7090231762432597,
+        "avg_confidence_margin_2_3": 0.18338887123213396
+      }
+    ],
+    "target_layer_top5_by_top2_hit_rate": [
+      {
+        "layer": 13,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.6321525885558583,
+        "top2_set_acc": 0.7193460490463215,
+        "top2_hit_rate": 0.8474114441416893,
+        "any_hit_rate": 0.9754768392370572,
+        "avg_confidence_sum_top2": 0.7448168223170558,
+        "avg_confidence_margin_2_3": 0.2302360030180427
+      },
+      {
+        "layer": 16,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.6348773841961853,
+        "top2_set_acc": 0.7166212534059946,
+        "top2_hit_rate": 0.8460490463215259,
+        "any_hit_rate": 0.9754768392370572,
+        "avg_confidence_sum_top2": 0.7675263430182225,
+        "avg_confidence_margin_2_3": 0.2510570698399959
+      },
+      {
+        "layer": 14,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.6893732970027248,
+        "top2_set_acc": 0.6948228882833788,
+        "top2_hit_rate": 0.8351498637602179,
+        "any_hit_rate": 0.9754768392370572,
+        "avg_confidence_sum_top2": 0.7597130337268195,
+        "avg_confidence_margin_2_3": 0.23582272344251096
+      },
+      {
+        "layer": 15,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.6893732970027248,
+        "top2_set_acc": 0.6811989100817438,
+        "top2_hit_rate": 0.832425068119891,
+        "any_hit_rate": 0.9836512261580381,
+        "avg_confidence_sum_top2": 0.7606873328744228,
+        "avg_confidence_margin_2_3": 0.23097058387640712
+      },
+      {
+        "layer": 11,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.7084468664850136,
+        "top2_set_acc": 0.6839237057220708,
+        "top2_hit_rate": 0.8310626702997275,
+        "any_hit_rate": 0.9782016348773842,
+        "avg_confidence_sum_top2": 0.7609711945544146,
+        "avg_confidence_margin_2_3": 0.220317842454043
+      }
+    ]
+  },
+  "distance_2": {
+    "source_layer_bottom5_by_top2_hit_rate": [
+      {
+        "layer": 19,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.5340599455040872,
+        "top2_set_acc": 0.4713896457765668,
+        "top2_hit_rate": 0.662125340599455,
+        "any_hit_rate": 0.8528610354223434,
+        "avg_confidence_sum_top2": 0.7086534526107746,
+        "avg_confidence_margin_2_3": 0.17574261078149161
+      },
+      {
+        "layer": 23,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.4904632152588556,
+        "top2_set_acc": 0.47956403269754766,
+        "top2_hit_rate": 0.6689373297002725,
+        "any_hit_rate": 0.8583106267029973,
+        "avg_confidence_sum_top2": 0.7034859468079393,
+        "avg_confidence_margin_2_3": 0.18548020396675985
+      },
+      {
+        "layer": 22,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.5803814713896458,
+        "top2_set_acc": 0.4768392370572207,
+        "top2_hit_rate": 0.6757493188010899,
+        "any_hit_rate": 0.8746594005449592,
+        "avg_confidence_sum_top2": 0.6985644862989638,
+        "avg_confidence_margin_2_3": 0.17478181664864925
+      },
+      {
+        "layer": 20,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.55858310626703,
+        "top2_set_acc": 0.4904632152588556,
+        "top2_hit_rate": 0.6880108991825613,
+        "any_hit_rate": 0.885558583106267,
+        "avg_confidence_sum_top2": 0.7062657323617701,
+        "avg_confidence_margin_2_3": 0.1797966055308116
+      },
+      {
+        "layer": 24,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.6021798365122616,
+        "top2_set_acc": 0.5122615803814714,
+        "top2_hit_rate": 0.7043596730245232,
+        "any_hit_rate": 0.896457765667575,
+        "avg_confidence_sum_top2": 0.7321539630032365,
+        "avg_confidence_margin_2_3": 0.1890925862991355
+      }
+    ],
+    "source_layer_top5_by_top2_hit_rate": [
+      {
+        "layer": 14,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.6239782016348774,
+        "top2_set_acc": 0.7084468664850136,
+        "top2_hit_rate": 0.8474114441416893,
+        "any_hit_rate": 0.9863760217983651,
+        "avg_confidence_sum_top2": 0.7717058397931039,
+        "avg_confidence_margin_2_3": 0.24563050562419422
+      },
+      {
+        "layer": 11,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.7138964577656676,
+        "top2_set_acc": 0.7029972752043597,
+        "top2_hit_rate": 0.8419618528610354,
+        "any_hit_rate": 0.9809264305177112,
+        "avg_confidence_sum_top2": 0.7570378916789791,
+        "avg_confidence_margin_2_3": 0.2324718906663419
+      },
+      {
+        "layer": 9,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.6866485013623979,
+        "top2_set_acc": 0.6975476839237057,
+        "top2_hit_rate": 0.840599455040872,
+        "any_hit_rate": 0.9836512261580381,
+        "avg_confidence_sum_top2": 0.7505027836934747,
+        "avg_confidence_margin_2_3": 0.22169559662121194
+      },
+      {
+        "layer": 29,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.5912806539509536,
+        "top2_set_acc": 0.7193460490463215,
+        "top2_hit_rate": 0.837874659400545,
+        "any_hit_rate": 0.9564032697547684,
+        "avg_confidence_sum_top2": 0.8200684116711734,
+        "avg_confidence_margin_2_3": 0.250463342791479
+      },
+      {
+        "layer": 12,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.6784741144414169,
+        "top2_set_acc": 0.7002724795640327,
+        "top2_hit_rate": 0.837874659400545,
+        "any_hit_rate": 0.9754768392370572,
+        "avg_confidence_sum_top2": 0.7560770211167817,
+        "avg_confidence_margin_2_3": 0.22627925507379162
+      }
+    ],
+    "target_layer_bottom5_by_top2_hit_rate": [
+      {
+        "layer": 21,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.5340599455040872,
+        "top2_set_acc": 0.4713896457765668,
+        "top2_hit_rate": 0.662125340599455,
+        "any_hit_rate": 0.8528610354223434,
+        "avg_confidence_sum_top2": 0.7086534526107746,
+        "avg_confidence_margin_2_3": 0.17574261078149161
+      },
+      {
+        "layer": 25,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.4904632152588556,
+        "top2_set_acc": 0.47956403269754766,
+        "top2_hit_rate": 0.6689373297002725,
+        "any_hit_rate": 0.8583106267029973,
+        "avg_confidence_sum_top2": 0.7034859468079393,
+        "avg_confidence_margin_2_3": 0.18548020396675985
+      },
+      {
+        "layer": 24,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.5803814713896458,
+        "top2_set_acc": 0.4768392370572207,
+        "top2_hit_rate": 0.6757493188010899,
+        "any_hit_rate": 0.8746594005449592,
+        "avg_confidence_sum_top2": 0.6985644862989638,
+        "avg_confidence_margin_2_3": 0.17478181664864925
+      },
+      {
+        "layer": 22,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.55858310626703,
+        "top2_set_acc": 0.4904632152588556,
+        "top2_hit_rate": 0.6880108991825613,
+        "any_hit_rate": 0.885558583106267,
+        "avg_confidence_sum_top2": 0.7062657323617701,
+        "avg_confidence_margin_2_3": 0.1797966055308116
+      },
+      {
+        "layer": 26,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.6021798365122616,
+        "top2_set_acc": 0.5122615803814714,
+        "top2_hit_rate": 0.7043596730245232,
+        "any_hit_rate": 0.896457765667575,
+        "avg_confidence_sum_top2": 0.7321539630032365,
+        "avg_confidence_margin_2_3": 0.1890925862991355
+      }
+    ],
+    "target_layer_top5_by_top2_hit_rate": [
+      {
+        "layer": 16,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.6239782016348774,
+        "top2_set_acc": 0.7084468664850136,
+        "top2_hit_rate": 0.8474114441416893,
+        "any_hit_rate": 0.9863760217983651,
+        "avg_confidence_sum_top2": 0.7717058397931039,
+        "avg_confidence_margin_2_3": 0.24563050562419422
+      },
+      {
+        "layer": 13,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.7138964577656676,
+        "top2_set_acc": 0.7029972752043597,
+        "top2_hit_rate": 0.8419618528610354,
+        "any_hit_rate": 0.9809264305177112,
+        "avg_confidence_sum_top2": 0.7570378916789791,
+        "avg_confidence_margin_2_3": 0.2324718906663419
+      },
+      {
+        "layer": 11,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.6866485013623979,
+        "top2_set_acc": 0.6975476839237057,
+        "top2_hit_rate": 0.840599455040872,
+        "any_hit_rate": 0.9836512261580381,
+        "avg_confidence_sum_top2": 0.7505027836934747,
+        "avg_confidence_margin_2_3": 0.22169559662121194
+      },
+      {
+        "layer": 31,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.5912806539509536,
+        "top2_set_acc": 0.7193460490463215,
+        "top2_hit_rate": 0.837874659400545,
+        "any_hit_rate": 0.9564032697547684,
+        "avg_confidence_sum_top2": 0.8200684116711734,
+        "avg_confidence_margin_2_3": 0.250463342791479
+      },
+      {
+        "layer": 14,
+        "num_tokens": 367,
+        "top1_exact_acc": 0.6784741144414169,
+        "top2_set_acc": 0.7002724795640327,
+        "top2_hit_rate": 0.837874659400545,
+        "any_hit_rate": 0.9754768392370572,
+        "avg_confidence_sum_top2": 0.7560770211167817,
+        "avg_confidence_margin_2_3": 0.22627925507379162
+      }
+    ]
+  }
+}

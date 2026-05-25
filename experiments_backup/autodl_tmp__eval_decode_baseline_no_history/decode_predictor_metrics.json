@@ -1,0 +1,82 @@
+{
+  "distance_1": {
+    "overall": {
+      "top1_exact_acc": 0.5957501280081925,
+      "top2_set_acc": 0.4832309267793139,
+      "top2_hit_rate": 0.7027649769585254,
+      "any_hit_rate": 0.9222990271377368,
+      "num_tokens": 31248
+    },
+    "confidence_thresholds": {
+      "0.0": {
+        "coverage_ratio": 1.0,
+        "selected_top2_hit_rate": 0.7027649769585254,
+        "selected_any_hit_rate": 0.9222990271377368,
+        "selected_num_tokens": 31248
+      },
+      "0.3": {
+        "coverage_ratio": 0.9992639528929852,
+        "selected_top2_hit_rate": 0.7031064851881506,
+        "selected_any_hit_rate": 0.9226261008807045,
+        "selected_num_tokens": 31225
+      },
+      "0.5": {
+        "coverage_ratio": 0.9876472094214029,
+        "selected_top2_hit_rate": 0.7085088458298231,
+        "selected_any_hit_rate": 0.9280020737476509,
+        "selected_num_tokens": 30862
+      },
+      "0.7": {
+        "coverage_ratio": 0.959005376344086,
+        "selected_top2_hit_rate": 0.7198751960489872,
+        "selected_any_hit_rate": 0.9381319451396536,
+        "selected_num_tokens": 29967
+      }
+    },
+    "top1_exact_acc": 0.5957501280081925,
+    "top2_set_acc": 0.4832309267793139,
+    "top2_hit_rate": 0.7027649769585254,
+    "any_hit_rate": 0.9222990271377368,
+    "num_tokens": 31248
+  },
+  "distance_2": {
+    "overall": {
+      "top1_exact_acc": 0.607175925925926,
+      "top2_set_acc": 0.5003306878306878,
+      "top2_hit_rate": 0.7190310846560847,
+      "any_hit_rate": 0.9377314814814814,
+      "num_tokens": 30240
+    },
+    "confidence_thresholds": {
+      "0.0": {
+        "coverage_ratio": 1.0,
+        "selected_top2_hit_rate": 0.7190310846560847,
+        "selected_any_hit_rate": 0.9377314814814814,
+        "selected_num_tokens": 30240
+      },
+      "0.3": {
+        "coverage_ratio": 0.9998015873015873,
+        "selected_top2_hit_rate": 0.719107627174704,
+        "selected_any_hit_rate": 0.9377852748561223,
+        "selected_num_tokens": 30234
+      },
+      "0.5": {
+        "coverage_ratio": 0.9964616402116402,
+        "selected_top2_hit_rate": 0.7204559784953374,
+        "selected_any_hit_rate": 0.9390701224571069,
+        "selected_num_tokens": 30133
+      },
+      "0.7": {
+        "coverage_ratio": 0.979728835978836,
+        "selected_top2_hit_rate": 0.7259425524015256,
+        "selected_any_hit_rate": 0.9431262024504675,
+        "selected_num_tokens": 29627
+      }
+    },
+    "top1_exact_acc": 0.607175925925926,
+    "top2_set_acc": 0.5003306878306878,
+    "top2_hit_rate": 0.7190310846560847,
+    "any_hit_rate": 0.9377314814814814,
+    "num_tokens": 30240
+  }
+}

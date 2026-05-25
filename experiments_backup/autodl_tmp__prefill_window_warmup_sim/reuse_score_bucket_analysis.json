@@ -1,0 +1,92 @@
+[
+  {
+    "reuse_score_threshold": 0.0,
+    "bucket": "low",
+    "num_window_layers": 68,
+    "avg_real_top2_share": 0.3746760317302597,
+    "avg_real_entropy": 2.879547493694497,
+    "warmup_hit_rate": 0.3895139316164191,
+    "wasted_warmup_ratio": 0.6104860683835809,
+    "demand_load_reduction": 0.3296819958500217
+  },
+  {
+    "reuse_score_threshold": 0.0,
+    "bucket": "medium",
+    "num_window_layers": 52,
+    "avg_real_top2_share": 0.45979614680786557,
+    "avg_real_entropy": 2.7678632059308748,
+    "warmup_hit_rate": 0.3895139316164191,
+    "wasted_warmup_ratio": 0.6104860683835809,
+    "demand_load_reduction": 0.3296819958500217
+  },
+  {
+    "reuse_score_threshold": 0.0,
+    "bucket": "high",
+    "num_window_layers": 2,
+    "avg_real_top2_share": 0.5990990990990991,
+    "avg_real_entropy": 2.568954392822061,
+    "warmup_hit_rate": 0.3895139316164191,
+    "wasted_warmup_ratio": 0.6104860683835809,
+    "demand_load_reduction": 0.3296819958500217
+  },
+  {
+    "reuse_score_threshold": 0.4,
+    "bucket": "low",
+    "num_window_layers": 0,
+    "avg_real_top2_share": 0.0,
+    "avg_real_entropy": 0.0,
+    "warmup_hit_rate": 0.17623275028566407,
+    "wasted_warmup_ratio": 0.5534675254385946,
+    "demand_load_reduction": 0.09549775611639241
+  },
+  {
+    "reuse_score_threshold": 0.4,
+    "bucket": "medium",
+    "num_window_layers": 52,
+    "avg_real_top2_share": 0.45979614680786557,
+    "avg_real_entropy": 2.7678632059308748,
+    "warmup_hit_rate": 0.17623275028566407,
+    "wasted_warmup_ratio": 0.5534675254385946,
+    "demand_load_reduction": 0.09549775611639241
+  },
+  {
+    "reuse_score_threshold": 0.4,
+    "bucket": "high",
+    "num_window_layers": 2,
+    "avg_real_top2_share": 0.5990990990990991,
+    "avg_real_entropy": 2.568954392822061,
+    "warmup_hit_rate": 0.17623275028566407,
+    "wasted_warmup_ratio": 0.5534675254385946,
+    "demand_load_reduction": 0.09549775611639241
+  },
+  {
+    "reuse_score_threshold": 0.6,
+    "bucket": "low",
+    "num_window_layers": 0,
+    "avg_real_top2_share": 0.0,
+    "avg_real_entropy": 0.0,
+    "warmup_hit_rate": 0.09324734112683485,
+    "wasted_warmup_ratio": 0.30067567567567566,
+    "demand_load_reduction": 0.004379192201901269
+  },
+  {
+    "reuse_score_threshold": 0.6,
+    "bucket": "medium",
+    "num_window_layers": 0,
+    "avg_real_top2_share": 0.0,
+    "avg_real_entropy": 0.0,
+    "warmup_hit_rate": 0.09324734112683485,
+    "wasted_warmup_ratio": 0.30067567567567566,
+    "demand_load_reduction": 0.004379192201901269
+  },
+  {
+    "reuse_score_threshold": 0.6,
+    "bucket": "high",
+    "num_window_layers": 2,
+    "avg_real_top2_share": 0.5990990990990991,
+    "avg_real_entropy": 2.568954392822061,
+    "warmup_hit_rate": 0.09324734112683485,
+    "wasted_warmup_ratio": 0.30067567567567566,
+    "demand_load_reduction": 0.004379192201901269
+  }
+]

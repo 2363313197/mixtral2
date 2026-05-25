@@ -1,6 +1,14 @@
+from __future__ import annotations
+
 import os
 import json
-from functools import cache
+try:
+    from functools import cache
+except ImportError:
+    from functools import lru_cache
+
+    def cache(func):
+        return lru_cache(maxsize=None)(func)
 from dataclasses import dataclass
 import typing as tp
 
@@ -168,28 +176,30 @@ def build_model(
     quant_config: QuantConfig,
     offload_config: OffloadConfig,
     state_path: str,
+    expert_predictor=None,
+    prefill_prediction_logger=None,
+    prefill_dataset_collector=None,
+    decode_expert_predictor=None,
+    decode_prediction_logger=None,
+    decode_dataset_collector=None,
 ):
-    model_name = "mistralai/Mixtral-8x7B-Instruct-v0.1"
-
+    model_config = AutoConfig.from_pretrained(state_path, local_files_only=True)
     state_dict_00 = load_00_expert_state_dict(state_path, device)
 
     def _make_module():
-        config = AutoConfig.from_pretrained(model_name)
-        expert = make_empty_expert(config, quant_config)
+        expert = make_empty_expert(model_config, quant_config)
         expert.load_state_dict(state_dict_00)
         return MixtralExpertWrapper(expert, device=device)
 
-    with device, with_default_dtype(torch.float16):
-        model = MixtralForCausalLM(
-            AutoConfig.from_pretrained(
-                model_name,
-                num_local_experts=0,
-                torch_dtype=torch.float16,
-                device_map=device,
-            ),
-        )
+    with with_default_dtype(torch.float16):
+        if device.type == "cuda":
+            torch.cuda.set_device(device)
+        init_config = model_config.__class__.from_dict(model_config.to_dict())
+        init_config.num_local_experts = 0
+        init_config.torch_dtype = torch.float16
+        model = MixtralForCausalLM(init_config)
+        model = model.to(device)
 
-    model_config = AutoConfig.from_pretrained(model_name)
     replace_attn_layers(model, model_config, quant_config, device)
     state_index_path = os.path.join(state_path, "model.safetensors.index.json")
     with open(state_index_path) as f:
@@ -214,6 +224,12 @@ def build_model(
             layer_idx,
             curr_layer.block_sparse_moe.gate,
             expert_cache,
+            expert_predictor=expert_predictor,
+            prefill_prediction_logger=prefill_prediction_logger,
+            prefill_dataset_collector=prefill_dataset_collector,
+            decode_expert_predictor=decode_expert_predictor,
+            decode_prediction_logger=decode_prediction_logger,
+            decode_dataset_collector=decode_dataset_collector,
         )
 
         for expert_idx in range(model_config.num_local_experts):
